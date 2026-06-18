@@ -1,0 +1,1 @@
+# CSharp-Disaster-Recovery\n\n## Overview\nEnterprise-grade disaster recovery implementation in CSharp.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/CSharp-Disaster-Recovery.git\ncd CSharp-Disaster-Recovery\n# Build instructions depend on the language\n```\n
